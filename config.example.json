@@ -1,0 +1,31 @@
+{
+  "yuque": {
+    "username": "",
+    "password": "",
+    "exportPath": "./temp/exported",
+    "cookiePath": "./modules/1-yuque-exporter/cookies.json",
+    "excludeBooks": [],
+    "includeBooks": [],
+    "skipDocPatterns": ["【未完成】", "【未写完】", "【草稿】"]
+  },
+  "hexo": {
+    "rootDir": "../",
+    "postsDir": "../source/_posts",
+    "imagesDir": "../themes/butterfly/source/img/filesimg",
+    "baseUrl": "/img/filesimg",
+    "defaultTags": ["默认标签"],
+    "defaultCategories": ["默认分类"]
+  },
+  "converter": {
+    "downloadImages": true,
+    "updateImageUrl": true,
+    "replaceImageHost": "",
+    "processWordImages": true,
+    "smartFormulaDetection": true
+  },
+  "deployment": {
+    "autoDeploy": false,
+    "previewFirst": true,
+    "cleanBefore": true
+  }
+}

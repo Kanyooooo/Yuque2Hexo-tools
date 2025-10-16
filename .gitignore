@@ -1,0 +1,31 @@
+# 配置文件（包含敏感信息）
+config.json
+
+# 临时文件
+temp/
+*.tmp
+*.log
+
+# 依赖文件
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE 文件
+.vscode/
+.idea/
+*.sublime-*
+
+# 语雀登录信息
+modules/1-yuque-exporter/cookies.json
+
+# 个人数据
+modules/source/
+modules/themes/
